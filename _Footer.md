@@ -1,1 +1,2 @@
-Kalman Filter for ARX or NARX models' parameters estimation.
+* Author: AutuanLiu
+* Email: autuanliu@163.com
